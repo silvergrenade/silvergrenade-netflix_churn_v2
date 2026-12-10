@@ -1,0 +1,5 @@
+dataset,churn_rate,best_model,best_roc_auc,best_pr_auc,best_f1,best_recall,best_precision,pr_auc_lift_over_baseline
+netflix,0.503,gradient_boosting,1.0,1.0,0.995,0.992,0.998,1.99
+telco,0.265,logreg,0.843,0.643,0.625,0.804,0.511,2.42
+kkbox_A_all,0.078,gradient_boosting,0.918,0.664,0.496,0.809,0.357,8.52
+kkbox_B_all,0.09,gradient_boosting,0.925,0.723,0.55,0.821,0.413,8.04

@@ -1,0 +1,37 @@
+                                          panel             group  users  churn_rate
+                   Last transaction: auto-renew                On 759833      0.0350
+                   Last transaction: auto-renew               Off 105673      0.3868
+                    Last transaction: cancelled                No 858011      0.0712
+                    Last transaction: cancelled               Yes   7495      0.8442
+                               Last plan length         8-30 days 843056      0.0583
+                               Last plan length        31-89 days   1328      0.5663
+                               Last plan length          90+ days  20466      0.8297
+                               Last plan length          1-7 days    655      0.8504
+                 Payment method (8 most common)                34  27823      0.0098
+                 Payment method (8 most common)                37  33963      0.0254
+                 Payment method (8 most common)                41 531015      0.0286
+                 Payment method (8 most common)                40  70104      0.0584
+                 Payment method (8 most common)                36  67815      0.1187
+                 Payment method (8 most common)                30  14693      0.1224
+                 Payment method (8 most common)                29  17626      0.1973
+                 Payment method (8 most common)                38  57232      0.3527
+Share of days active before expiry x auto-renew  Auto-renew on Q1 167314      0.0809
+Share of days active before expiry x auto-renew  Auto-renew on Q2 165176      0.0190
+Share of days active before expiry x auto-renew  Auto-renew on Q3 149678      0.0266
+Share of days active before expiry x auto-renew  Auto-renew on Q4 141797      0.0200
+Share of days active before expiry x auto-renew  Auto-renew on Q5 135202      0.0204
+Share of days active before expiry x auto-renew Auto-renew off Q1   5605      0.7607
+Share of days active before expiry x auto-renew Auto-renew off Q2   7743      0.5076
+Share of days active before expiry x auto-renew Auto-renew off Q3  23240      0.4295
+Share of days active before expiry x auto-renew Auto-renew off Q4  31122      0.3571
+Share of days active before expiry x auto-renew Auto-renew off Q5  37717      0.3059
+Days since last listen (at cutoff) x auto-renew  Auto-renew on Q1 137934      0.0269
+Days since last listen (at cutoff) x auto-renew  Auto-renew on Q2 142028      0.0168
+Days since last listen (at cutoff) x auto-renew  Auto-renew on Q3 149509      0.0266
+Days since last listen (at cutoff) x auto-renew  Auto-renew on Q4 160271      0.0462
+Days since last listen (at cutoff) x auto-renew  Auto-renew on Q5 169425      0.0518
+Days since last listen (at cutoff) x auto-renew Auto-renew off Q1  34985      0.4152
+Days since last listen (at cutoff) x auto-renew Auto-renew off Q2  30891      0.3154
+Days since last listen (at cutoff) x auto-renew Auto-renew off Q3  23409      0.3308
+Days since last listen (at cutoff) x auto-renew Auto-renew off Q4  12648      0.4877
+Days since last listen (at cutoff) x auto-renew Auto-renew off Q5   3494      0.7573

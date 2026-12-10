@@ -1,0 +1,57 @@
+Synthetic checks: {
+  "churn_rate": 0.503,
+  "n_missing_cells": 0,
+  "avg_watch_time_equals_watch_hours_over_last_login_plus_1_share": 1.0,
+  "distinct_fees_per_plan": {
+    "Basic": 1,
+    "Premium": 1,
+    "Standard": 1
+  },
+  "category_share_std (near 0 = suspiciously uniform)": {
+    "region": 0.008326984248013604,
+    "device": 0.007075309180523496,
+    "gender": 0.007910330797971304,
+    "payment_method": 0.0053907327887774146,
+    "favorite_genre": 0.003465475985997276
+  },
+  "last_login_days_range": [
+    0,
+    60
+  ],
+  "age_range": [
+    18,
+    70
+  ]
+}
+CS 210 replication (RF accuracy):
+ fold                 2.0000
+rf_acc_with_id       0.9562
+rf_acc_without_id    0.9788
+dtype: float64
+  [netflix] majority           test ROC-AUC=0.500  F1=0.669
+  [netflix] logreg             test ROC-AUC=0.969  F1=0.894
+  [netflix] random_forest      test ROC-AUC=0.997  F1=0.976
+  [netflix] gradient_boosting  test ROC-AUC=1.000  F1=0.992
+  [netflix_no_derived] majority           test ROC-AUC=0.500  F1=0.669
+  [netflix_no_derived] logreg             test ROC-AUC=0.966  F1=0.880
+  [netflix_no_derived] random_forest      test ROC-AUC=0.998  F1=0.976
+  [netflix_no_derived] gradient_boosting  test ROC-AUC=1.000  F1=0.987
+                                 roc_auc         pr_auc             f1      precision         recall       log_loss       accuracy
+dataset model                                                                                                                     
+netflix gradient_boosting      1.0 ± 0.0      1.0 ± 0.0  0.995 ± 0.003  0.998 ± 0.002  0.992 ± 0.005  0.024 ± 0.015  0.995 ± 0.003
+        logreg             0.965 ± 0.009  0.967 ± 0.008  0.893 ± 0.018    0.89 ± 0.01  0.897 ± 0.037  0.241 ± 0.031  0.892 ± 0.016
+        majority               0.5 ± 0.0  0.503 ± 0.001  0.669 ± 0.001  0.503 ± 0.001      1.0 ± 0.0  6.866 ± 0.009  0.503 ± 0.001
+        random_forest      0.996 ± 0.001  0.997 ± 0.001  0.968 ± 0.006   0.97 ± 0.016  0.966 ± 0.018  0.181 ± 0.009  0.968 ± 0.006
+dataset             model                feature  importance_mean  importance_std
+netflix gradient_boosting avg_watch_time_per_day         0.106838        0.006474
+netflix gradient_boosting        last_login_days         0.068400        0.009205
+netflix gradient_boosting            watch_hours         0.056693        0.002931
+netflix gradient_boosting     number_of_profiles         0.039087        0.002614
+netflix gradient_boosting         payment_method         0.020127        0.001528
+netflix gradient_boosting            monthly_fee         0.008641        0.000466
+netflix     random_forest avg_watch_time_per_day         0.133130        0.007141
+netflix     random_forest        last_login_days         0.058224        0.007055
+netflix     random_forest            watch_hours         0.040250        0.002339
+netflix     random_forest     number_of_profiles         0.029799        0.001401
+netflix     random_forest         payment_method         0.014817        0.000705
+netflix     random_forest      subscription_type         0.007856        0.000588

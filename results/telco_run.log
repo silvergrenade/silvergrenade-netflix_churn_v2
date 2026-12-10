@@ -1,0 +1,28 @@
+cleaning: {'raw_rows': 7043, 'duplicate_ids': 0, 'blank_total_charges': 11, 'blank_total_charges_with_tenure_0': 11}
+  [telco] majority           test ROC-AUC=0.500  F1=0.000
+  [telco] logreg             test ROC-AUC=0.854  F1=0.637
+  [telco] random_forest      test ROC-AUC=0.856  F1=0.645
+  [telco] gradient_boosting  test ROC-AUC=0.842  F1=0.640
+                                 roc_auc         pr_auc             f1      precision         recall       log_loss       accuracy
+dataset model                                                                                                                     
+telco   gradient_boosting  0.824 ± 0.008  0.621 ± 0.024  0.602 ± 0.008  0.541 ± 0.017  0.679 ± 0.021  0.499 ± 0.014   0.762 ± 0.01
+        logreg              0.843 ± 0.01  0.643 ± 0.033  0.625 ± 0.018   0.511 ± 0.02  0.804 ± 0.014  0.495 ± 0.017  0.744 ± 0.016
+        majority               0.5 ± 0.0    0.265 ± 0.0      0.0 ± 0.0      0.0 ± 0.0      0.0 ± 0.0  3.666 ± 0.001    0.735 ± 0.0
+        random_forest      0.842 ± 0.009   0.65 ± 0.024  0.626 ± 0.012  0.531 ± 0.024  0.764 ± 0.018  0.476 ± 0.015  0.757 ± 0.015
+dataset             model         feature  importance_mean  importance_std
+  telco gradient_boosting        Contract         0.083261        0.003815
+  telco gradient_boosting          tenure         0.046481        0.003958
+  telco gradient_boosting InternetService         0.028099        0.003937
+  telco gradient_boosting  MonthlyCharges         0.023732        0.005610
+  telco gradient_boosting    TotalCharges         0.006348        0.003377
+  telco gradient_boosting     TechSupport         0.003601        0.001021
+  telco gradient_boosting    PhoneService         0.002104        0.000578
+  telco gradient_boosting          gender         0.002013        0.000979
+  telco     random_forest        Contract         0.076196        0.002955
+  telco     random_forest InternetService         0.036452        0.005190
+  telco     random_forest          tenure         0.024452        0.002252
+  telco     random_forest    TotalCharges         0.008805        0.003374
+  telco     random_forest  MonthlyCharges         0.007159        0.002846
+  telco     random_forest   PaymentMethod         0.002558        0.002410
+  telco     random_forest StreamingMovies         0.002528        0.001573
+  telco     random_forest  OnlineSecurity         0.001760        0.001524

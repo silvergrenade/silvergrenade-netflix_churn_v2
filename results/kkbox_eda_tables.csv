@@ -1,0 +1,37 @@
+panel,group,users,churn_rate
+Last transaction: auto-renew,On,759833,0.03497215835584925
+Last transaction: auto-renew,Off,105673,0.3868348584785139
+Last transaction: cancelled,No,858011,0.07123917991727378
+Last transaction: cancelled,Yes,7495,0.8441627751834556
+Last plan length,8-30 days,843056,0.058312852289764856
+Last plan length,31-89 days,1328,0.5662650602409639
+Last plan length,90+ days,20466,0.8296687188507769
+Last plan length,1-7 days,655,0.850381679389313
+Payment method (8 most common),34,27823,0.009847967508895519
+Payment method (8 most common),37,33963,0.0253805611989518
+Payment method (8 most common),41,531015,0.02861877724734706
+Payment method (8 most common),40,70104,0.058441743695081594
+Payment method (8 most common),36,67815,0.11870530118705301
+Payment method (8 most common),30,14693,0.1223711971687198
+Payment method (8 most common),29,17626,0.19726540338136844
+Payment method (8 most common),38,57232,0.35270478054235394
+Share of days active before expiry x auto-renew,Auto-renew on Q1,167314,0.08093763821318001
+Share of days active before expiry x auto-renew,Auto-renew on Q2,165176,0.018991863224681552
+Share of days active before expiry x auto-renew,Auto-renew on Q3,149678,0.026623819131736125
+Share of days active before expiry x auto-renew,Auto-renew on Q4,141797,0.020007475475503713
+Share of days active before expiry x auto-renew,Auto-renew on Q5,135202,0.020354728480347924
+Share of days active before expiry x auto-renew,Auto-renew off Q1,5605,0.7607493309545049
+Share of days active before expiry x auto-renew,Auto-renew off Q2,7743,0.5075552111584657
+Share of days active before expiry x auto-renew,Auto-renew off Q3,23240,0.4294750430292599
+Share of days active before expiry x auto-renew,Auto-renew off Q4,31122,0.3570785939206992
+Share of days active before expiry x auto-renew,Auto-renew off Q5,37717,0.3059098019460721
+Days since last listen (at cutoff) x auto-renew,Auto-renew on Q1,137934,0.026904171560311455
+Days since last listen (at cutoff) x auto-renew,Auto-renew on Q2,142028,0.016820626918635763
+Days since last listen (at cutoff) x auto-renew,Auto-renew on Q3,149509,0.026620471008434274
+Days since last listen (at cutoff) x auto-renew,Auto-renew on Q4,160271,0.04615931765572062
+Days since last listen (at cutoff) x auto-renew,Auto-renew on Q5,169425,0.05179282868525897
+Days since last listen (at cutoff) x auto-renew,Auto-renew off Q1,34985,0.41520651707874806
+Days since last listen (at cutoff) x auto-renew,Auto-renew off Q2,30891,0.31536693535333915
+Days since last listen (at cutoff) x auto-renew,Auto-renew off Q3,23409,0.33077021658336536
+Days since last listen (at cutoff) x auto-renew,Auto-renew off Q4,12648,0.4877450980392157
+Days since last listen (at cutoff) x auto-renew,Auto-renew off Q5,3494,0.7572982255294791

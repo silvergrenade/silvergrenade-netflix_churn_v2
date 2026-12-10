@@ -1,0 +1,30 @@
+test users 173,102, churners 13,490 (7.8%); median monthly price 129 -> V=774, c=43, save rate 25%
+  test_users: 173,102
+  churners: 13,490
+  monthly_price: 129.000
+  V: 774.000
+  c: 43.000
+  save_rate: 0.250
+  model_best_k: 14,733
+  model_best_share: 0.085
+  model_best_net: 1,022,067.000
+  model_best_precision: 0.581
+  model_best_recall: 0.634
+  rule_k: 21,014
+  rule_net: 674,390.500
+  rule_recall: 0.605
+  rule_precision: 0.388
+  model_at_rule_k_net: 984,571.000
+  model_at_rule_k_recall: 0.723
+  contact_all_net: -4,833,071.000
+
+ save_rate  cost_months  best_k_share  model_net  rule_net  contact_all_net  breakeven_precision
+      0.10        0.167        0.0826     347113    179396         -2677567               0.2778
+      0.10        0.333        0.0410     142192   -272405         -6399260               0.5556
+      0.10        0.667        0.0000          0  -1176007        -13842646               1.1111
+      0.25        0.167        0.1659    1465311   1126192         -1111378               0.1111
+      0.25        0.333        0.0851    1022067    674390         -4833071               0.2222
+      0.25        0.667        0.0497     527223   -229212        -12276457               0.4444
+      0.50        0.167        0.2233    3602583   2704184          1498937               0.0556
+      0.50        0.333        0.1659    2930622   2252383         -2222756               0.1111
+      0.50        0.667        0.0851    2044134   1348781         -9666142               0.2222

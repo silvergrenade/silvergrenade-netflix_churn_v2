@@ -1,0 +1,47 @@
+
+kkbox_A_mem: 865,506 rows, 6 features, churn 7.8%
+  [kkbox_A_mem] majority           test ROC-AUC=0.500  F1=0.000
+  [kkbox_A_mem] logreg             test ROC-AUC=0.726  F1=0.259
+  [kkbox_A_mem] random_forest      test ROC-AUC=0.764  F1=0.270
+  [kkbox_A_mem] gradient_boosting  test ROC-AUC=0.764  F1=0.267
+  done in 2.7 min
+
+kkbox_A_mem_tx: 865,506 rows, 23 features, churn 7.8%
+  [kkbox_A_mem_tx] majority           test ROC-AUC=0.500  F1=0.000
+  [kkbox_A_mem_tx] logreg             test ROC-AUC=0.865  F1=0.509
+  [kkbox_A_mem_tx] random_forest      test ROC-AUC=0.901  F1=0.503
+  [kkbox_A_mem_tx] gradient_boosting  test ROC-AUC=0.906  F1=0.492
+  done in 3.4 min
+
+kkbox_A_all: 865,506 rows, 33 features, churn 7.8%
+  [kkbox_A_all] majority           test ROC-AUC=0.500  F1=0.000
+  [kkbox_A_all] logreg             test ROC-AUC=0.884  F1=0.493
+  [kkbox_A_all] random_forest      test ROC-AUC=0.914  F1=0.508
+  [kkbox_A_all] gradient_boosting  test ROC-AUC=0.919  F1=0.496
+  done in 5.7 min
+
+kkbox_B_all: 970,960 rows, 33 features, churn 9.0%
+  [kkbox_B_all] majority           test ROC-AUC=0.500  F1=0.000
+  [kkbox_B_all] logreg             test ROC-AUC=0.872  F1=0.509
+  [kkbox_B_all] random_forest      test ROC-AUC=0.920  F1=0.558
+  [kkbox_B_all] gradient_boosting  test ROC-AUC=0.928  F1=0.553
+  done in 7.0 min
+
+                                        roc_auc         pr_auc             f1      precision         recall       log_loss       accuracy
+dataset        model                                                                                                                     
+kkbox_A_all    gradient_boosting  0.918 ± 0.001  0.664 ± 0.004  0.496 ± 0.002  0.357 ± 0.002  0.809 ± 0.004  0.336 ± 0.002  0.872 ± 0.001
+               logreg             0.882 ± 0.001  0.591 ± 0.003  0.493 ± 0.003  0.368 ± 0.003  0.746 ± 0.004  0.392 ± 0.002   0.88 ± 0.001
+               majority               0.5 ± 0.0    0.078 ± 0.0      0.0 ± 0.0      0.0 ± 0.0      0.0 ± 0.0    1.077 ± 0.0    0.922 ± 0.0
+               random_forest      0.913 ± 0.001  0.631 ± 0.004  0.504 ± 0.001   0.37 ± 0.001  0.788 ± 0.005  0.351 ± 0.002  0.879 ± 0.001
+kkbox_A_mem    gradient_boosting  0.765 ± 0.003  0.217 ± 0.005  0.268 ± 0.001  0.165 ± 0.001  0.713 ± 0.007  0.574 ± 0.001  0.697 ± 0.002
+               logreg             0.727 ± 0.003  0.188 ± 0.002   0.26 ± 0.002  0.159 ± 0.001  0.714 ± 0.006  0.601 ± 0.001  0.684 ± 0.001
+               majority               0.5 ± 0.0    0.078 ± 0.0      0.0 ± 0.0      0.0 ± 0.0      0.0 ± 0.0    1.077 ± 0.0    0.922 ± 0.0
+               random_forest      0.764 ± 0.003  0.211 ± 0.003  0.271 ± 0.002  0.168 ± 0.001  0.699 ± 0.005  0.576 ± 0.001  0.707 ± 0.002
+kkbox_A_mem_tx gradient_boosting  0.907 ± 0.001  0.647 ± 0.004  0.493 ± 0.002  0.358 ± 0.001  0.794 ± 0.005  0.352 ± 0.002  0.873 ± 0.001
+               logreg             0.865 ± 0.002  0.579 ± 0.004  0.509 ± 0.003  0.391 ± 0.003  0.728 ± 0.004  0.403 ± 0.002  0.891 ± 0.001
+               majority               0.5 ± 0.0    0.078 ± 0.0      0.0 ± 0.0      0.0 ± 0.0      0.0 ± 0.0    1.077 ± 0.0    0.922 ± 0.0
+               random_forest      0.901 ± 0.001  0.608 ± 0.005  0.508 ± 0.006  0.381 ± 0.008  0.761 ± 0.007  0.374 ± 0.002  0.885 ± 0.003
+kkbox_B_all    gradient_boosting  0.925 ± 0.001  0.723 ± 0.002   0.55 ± 0.002  0.413 ± 0.002  0.821 ± 0.003  0.319 ± 0.001  0.879 ± 0.001
+               logreg             0.871 ± 0.001  0.564 ± 0.003  0.509 ± 0.002  0.395 ± 0.001  0.716 ± 0.005  0.425 ± 0.001  0.876 ± 0.001
+               majority               0.5 ± 0.0     0.09 ± 0.0      0.0 ± 0.0      0.0 ± 0.0      0.0 ± 0.0    1.243 ± 0.0     0.91 ± 0.0
+               random_forest      0.918 ± 0.001  0.675 ± 0.003  0.554 ± 0.001  0.425 ± 0.001  0.797 ± 0.002  0.346 ± 0.001  0.885 ± 0.001

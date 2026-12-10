@@ -1,0 +1,13 @@
+from,to,model,metric,from_mean,to_mean,gain,p_value,significant_0.05
+kkbox_A_mem,kkbox_A_mem_tx,logreg,roc_auc,0.7271,0.8654,0.1383,0.0,True
+kkbox_A_mem,kkbox_A_mem_tx,logreg,pr_auc,0.1879,0.5789,0.391,0.0,True
+kkbox_A_mem,kkbox_A_mem_tx,random_forest,roc_auc,0.7635,0.9008,0.1373,0.0,True
+kkbox_A_mem,kkbox_A_mem_tx,random_forest,pr_auc,0.2108,0.6075,0.3967,0.0,True
+kkbox_A_mem,kkbox_A_mem_tx,gradient_boosting,roc_auc,0.7646,0.9067,0.1421,0.0,True
+kkbox_A_mem,kkbox_A_mem_tx,gradient_boosting,pr_auc,0.2166,0.6467,0.4301,0.0,True
+kkbox_A_mem_tx,kkbox_A_all,logreg,roc_auc,0.8654,0.882,0.0166,0.0001,True
+kkbox_A_mem_tx,kkbox_A_all,logreg,pr_auc,0.5789,0.5915,0.0126,0.0012,True
+kkbox_A_mem_tx,kkbox_A_all,random_forest,roc_auc,0.9008,0.9132,0.0124,0.0,True
+kkbox_A_mem_tx,kkbox_A_all,random_forest,pr_auc,0.6075,0.6307,0.0232,0.0001,True
+kkbox_A_mem_tx,kkbox_A_all,gradient_boosting,roc_auc,0.9067,0.918,0.0113,0.0,True
+kkbox_A_mem_tx,kkbox_A_all,gradient_boosting,pr_auc,0.6467,0.6636,0.0169,0.0,True

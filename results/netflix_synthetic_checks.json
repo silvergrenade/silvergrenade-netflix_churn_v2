@@ -1,0 +1,25 @@
+{
+  "churn_rate": 0.503,
+  "n_missing_cells": 0,
+  "avg_watch_time_equals_watch_hours_over_last_login_plus_1_share": 1.0,
+  "distinct_fees_per_plan": {
+    "Basic": 1,
+    "Premium": 1,
+    "Standard": 1
+  },
+  "category_share_std (near 0 = suspiciously uniform)": {
+    "region": 0.008326984248013604,
+    "device": 0.007075309180523496,
+    "gender": 0.007910330797971304,
+    "payment_method": 0.0053907327887774146,
+    "favorite_genre": 0.003465475985997276
+  },
+  "last_login_days_range": [
+    0,
+    60
+  ],
+  "age_range": [
+    18,
+    70
+  ]
+}

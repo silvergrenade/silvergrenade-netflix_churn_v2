@@ -1,0 +1,41 @@
+{
+  "mem": [
+    "mem_has_record",
+    "mem_age",
+    "mem_gender",
+    "mem_city",
+    "mem_registered_via",
+    "mem_tenure_days"
+  ],
+  "tx": [
+    "tx_count",
+    "tx_count_90d",
+    "tx_cancel_count",
+    "tx_auto_renew_share",
+    "tx_mean_plan_days",
+    "tx_total_paid",
+    "tx_n_payment_methods",
+    "tx_any_free",
+    "tx_days_since_first",
+    "tx_last_auto_renew",
+    "tx_last_is_cancel",
+    "tx_last_plan_days",
+    "tx_last_list_price",
+    "tx_last_paid",
+    "tx_last_discount",
+    "tx_last_payment_method",
+    "tx_days_to_expiry"
+  ],
+  "log": [
+    "log_window_days",
+    "log_days_active",
+    "log_active_share",
+    "log_secs_per_day",
+    "log_unq_per_day",
+    "log_completion_share",
+    "log_skip_share",
+    "log_days_since_last",
+    "log_recent7_secs_per_day",
+    "log_trend_ratio"
+  ]
+}

@@ -1,0 +1,191 @@
+dataset,model,concept,repeat,n_columns,base_auc,auc_drop
+Netflix (synthetic),gradient_boosting,Engagement,0,2,0.9998359940957875,0.27320183526606967
+Netflix (synthetic),gradient_boosting,Engagement,1,2,0.9998359940957875,0.309719149889396
+Netflix (synthetic),gradient_boosting,Engagement,2,2,0.9998359940957875,0.3319879515662565
+Netflix (synthetic),gradient_boosting,Engagement,3,2,0.9998359940957875,0.32425167306023017
+Netflix (synthetic),gradient_boosting,Engagement,4,2,0.9998359940957875,0.2960586581116921
+Netflix (synthetic),gradient_boosting,Recency,0,1,0.9998359940957875,0.06317827441787915
+Netflix (synthetic),gradient_boosting,Recency,1,1,0.9998359940957875,0.06823045629642677
+Netflix (synthetic),gradient_boosting,Recency,2,1,0.9998359940957875,0.0735706485433476
+Netflix (synthetic),gradient_boosting,Recency,3,1,0.9998359940957875,0.06863447084095031
+Netflix (synthetic),gradient_boosting,Recency,4,1,0.9998359940957875,0.06396230264289515
+Netflix (synthetic),gradient_boosting,Price & spend,0,1,0.9998359940957875,0.008272297802720985
+Netflix (synthetic),gradient_boosting,Price & spend,1,1,0.9998359940957875,0.0068042449528182836
+Netflix (synthetic),gradient_boosting,Price & spend,2,1,0.9998359940957875,0.008208295498637996
+Netflix (synthetic),gradient_boosting,Price & spend,3,1,0.9998359940957875,0.007540271449772318
+Netflix (synthetic),gradient_boosting,Price & spend,4,1,0.9998359940957875,0.007396266265585649
+Netflix (synthetic),gradient_boosting,Commitment & billing,0,1,0.9998359940957875,0.02016472593013363
+Netflix (synthetic),gradient_boosting,Commitment & billing,1,1,0.9998359940957875,0.020256729242252747
+Netflix (synthetic),gradient_boosting,Commitment & billing,2,1,0.9998359940957875,0.02150077402786499
+Netflix (synthetic),gradient_boosting,Commitment & billing,3,1,0.9998359940957875,0.017172618214255753
+Netflix (synthetic),gradient_boosting,Commitment & billing,4,1,0.9998359940957875,0.016820605541799538
+Netflix (synthetic),gradient_boosting,Plan & services,0,2,0.9998359940957875,0.03648531347128503
+Netflix (synthetic),gradient_boosting,Plan & services,1,2,0.9998359940957875,0.03817337424147271
+Netflix (synthetic),gradient_boosting,Plan & services,2,2,0.9998359940957875,0.04177350384613854
+Netflix (synthetic),gradient_boosting,Plan & services,3,2,0.9998359940957875,0.03656531635138871
+Netflix (synthetic),gradient_boosting,Plan & services,4,2,0.9998359940957875,0.033153193514966595
+Netflix (synthetic),gradient_boosting,Demographics,0,2,0.9998359940957875,-4.4001584056929666e-05
+Netflix (synthetic),gradient_boosting,Demographics,1,2,0.9998359940957875,0.0
+Netflix (synthetic),gradient_boosting,Demographics,2,2,0.9998359940957875,-2.4000864031092917e-05
+Netflix (synthetic),gradient_boosting,Demographics,3,2,0.9998359940957875,8.000288010401313e-06
+Netflix (synthetic),gradient_boosting,Demographics,4,2,0.9998359940957875,-4.000144005145145e-06
+Netflix (synthetic),gradient_boosting,Other,0,3,0.9998359940957875,-2.8001008036238062e-05
+Netflix (synthetic),gradient_boosting,Other,1,3,0.9998359940957875,-3.200115204138321e-05
+Netflix (synthetic),gradient_boosting,Other,2,3,0.9998359940957875,8.000288010401313e-06
+Netflix (synthetic),gradient_boosting,Other,3,3,0.9998359940957875,-2.000072002583675e-05
+Netflix (synthetic),gradient_boosting,Other,4,3,0.9998359940957875,1.6000576020802626e-05
+Netflix (synthetic),random_forest,Engagement,0,2,0.9973319039485421,0.3289198411142801
+Netflix (synthetic),random_forest,Engagement,1,2,0.9973319039485421,0.3243916781004116
+Netflix (synthetic),random_forest,Engagement,2,2,0.9973319039485421,0.3370921353168713
+Netflix (synthetic),random_forest,Engagement,3,2,0.9973319039485421,0.317667436027697
+Netflix (synthetic),random_forest,Engagement,4,2,0.9973319039485421,0.3408442703937341
+Netflix (synthetic),random_forest,Recency,0,1,0.9973319039485421,0.06007816281386125
+Netflix (synthetic),random_forest,Recency,1,1,0.9973319039485421,0.06125820529539061
+Netflix (synthetic),random_forest,Recency,2,1,0.9973319039485421,0.0699145169226092
+Netflix (synthetic),random_forest,Recency,3,1,0.9973319039485421,0.05591001276045937
+Netflix (synthetic),random_forest,Recency,4,1,0.9973319039485421,0.05294590605261784
+Netflix (synthetic),random_forest,Price & spend,0,1,0.9973319039485421,0.0037961366609197134
+Netflix (synthetic),random_forest,Price & spend,1,1,0.9973319039485421,0.003320119524302778
+Netflix (synthetic),random_forest,Price & spend,2,1,0.9973319039485421,0.004416158981723206
+Netflix (synthetic),random_forest,Price & spend,3,1,0.9973319039485421,0.0032801180842508826
+Netflix (synthetic),random_forest,Price & spend,4,1,0.9973319039485421,0.003548127732598272
+Netflix (synthetic),random_forest,Commitment & billing,0,1,0.9973319039485421,0.014740530659103634
+Netflix (synthetic),random_forest,Commitment & billing,1,1,0.9973319039485421,0.015204547363705023
+Netflix (synthetic),random_forest,Commitment & billing,2,1,0.9973319039485421,0.015880571700581103
+Netflix (synthetic),random_forest,Commitment & billing,3,1,0.9973319039485421,0.013844498401942462
+Netflix (synthetic),random_forest,Commitment & billing,4,1,0.9973319039485421,0.018180654503561988
+Netflix (synthetic),random_forest,Plan & services,0,2,0.9973319039485421,0.04002944105987816
+Netflix (synthetic),random_forest,Plan & services,1,2,0.9973319039485421,0.03944542003512119
+Netflix (synthetic),random_forest,Plan & services,2,2,0.9973319039485421,0.03616130180686483
+Netflix (synthetic),random_forest,Plan & services,3,2,0.9973319039485421,0.03457324463680678
+Netflix (synthetic),random_forest,Plan & services,4,2,0.9973319039485421,0.038997403906540606
+Netflix (synthetic),random_forest,Demographics,0,2,0.9973319039485421,2.000072002583675e-05
+Netflix (synthetic),random_forest,Demographics,1,2,0.9973319039485421,0.00016400590421239425
+Netflix (synthetic),random_forest,Demographics,2,2,0.9973319039485421,-8.000288010368006e-05
+Netflix (synthetic),random_forest,Demographics,3,2,0.9973319039485421,-0.000156005616202326
+Netflix (synthetic),random_forest,Demographics,4,2,0.9973319039485421,0.00018400662423834202
+Netflix (synthetic),random_forest,Other,0,3,0.9973319039485421,0.00019200691224885436
+Netflix (synthetic),random_forest,Other,1,3,0.9973319039485421,0.0004640167046013888
+Netflix (synthetic),random_forest,Other,2,3,0.9973319039485421,0.00023600849630578402
+Netflix (synthetic),random_forest,Other,3,3,0.9973319039485421,0.0001880067682435982
+Netflix (synthetic),random_forest,Other,4,3,0.9973319039485421,8.400302410882521e-05
+Telco,gradient_boosting,Tenure,0,1,0.8417771060993569,0.054859335038363266
+Telco,gradient_boosting,Tenure,1,1,0.8417771060993569,0.04222661396574445
+Telco,gradient_boosting,Tenure,2,1,0.8417771060993569,0.04136764060037723
+Telco,gradient_boosting,Tenure,3,1,0.8417771060993569,0.05234312433800936
+Telco,gradient_boosting,Tenure,4,1,0.8417771060993569,0.04065333643338764
+Telco,gradient_boosting,Price & spend,0,2,0.8417771060993569,0.015483479294221114
+Telco,gradient_boosting,Price & spend,1,2,0.8417771060993569,0.017924772016843837
+Telco,gradient_boosting,Price & spend,2,2,0.8417771060993569,0.02280477408354653
+Telco,gradient_boosting,Price & spend,3,2,0.8417771060993569,0.015620398356971266
+Telco,gradient_boosting,Price & spend,4,2,0.8417771060993569,0.024161047818336945
+Telco,gradient_boosting,Commitment & billing,0,3,0.8417771060993569,0.10862460926399553
+Telco,gradient_boosting,Commitment & billing,1,3,0.8417771060993569,0.09343176005580112
+Telco,gradient_boosting,Commitment & billing,2,3,0.8417771060993569,0.12259422873233627
+Telco,gradient_boosting,Commitment & billing,3,3,0.8417771060993569,0.0830414115580358
+Telco,gradient_boosting,Commitment & billing,4,3,0.8417771060993569,0.09565346560231491
+Telco,gradient_boosting,Plan & services,0,9,0.8417771060993569,0.04285954170864659
+Telco,gradient_boosting,Plan & services,1,9,0.8417771060993569,0.045212999560825806
+Telco,gradient_boosting,Plan & services,2,9,0.8417771060993569,0.05013175230566547
+Telco,gradient_boosting,Plan & services,3,9,0.8417771060993569,0.04347180242320914
+Telco,gradient_boosting,Plan & services,4,9,0.8417771060993569,0.034107055206799575
+Telco,gradient_boosting,Demographics,0,4,0.8417771060993569,-0.003937068898705487
+Telco,gradient_boosting,Demographics,1,4,0.8417771060993569,0.00502079619726703
+Telco,gradient_boosting,Demographics,2,4,0.8417771060993569,0.0007401379524142326
+Telco,gradient_boosting,Demographics,3,4,0.8417771060993569,-0.0011883541295305555
+Telco,gradient_boosting,Demographics,4,4,0.8417771060993569,0.00357281252421926
+Telco,random_forest,Tenure,0,1,0.8557040998217469,0.027744193856725774
+Telco,random_forest,Tenure,1,1,0.8557040998217469,0.02401896199850162
+Telco,random_forest,Tenure,2,1,0.8557040998217469,0.02821436875145311
+Telco,random_forest,Tenure,3,1,0.8557040998217469,0.024052545919553525
+Telco,random_forest,Tenure,4,1,0.8557040998217469,0.024184298225218948
+Telco,random_forest,Price & spend,0,2,0.8557040998217469,0.014184039887364719
+Telco,random_forest,Price & spend,1,2,0.8557040998217469,0.014597380454157927
+Telco,random_forest,Price & spend,2,2,0.8557040998217469,0.008230644036270496
+Telco,random_forest,Price & spend,3,2,0.8557040998217469,0.011716913379317462
+Telco,random_forest,Price & spend,4,2,0.8557040998217469,0.00963471027409657
+Telco,random_forest,Commitment & billing,0,3,0.8557040998217469,0.10231341548477102
+Telco,random_forest,Commitment & billing,1,3,0.8557040998217469,0.10051021726213538
+Telco,random_forest,Commitment & billing,2,3,0.8557040998217469,0.11077398021132034
+Telco,random_forest,Commitment & billing,3,3,0.8557040998217469,0.10095455837143819
+Telco,random_forest,Commitment & billing,4,3,0.8557040998217469,0.09861660079051382
+Telco,random_forest,Plan & services,0,9,0.8557040998217469,0.0579748895605674
+Telco,random_forest,Plan & services,1,9,0.8557040998217469,0.051821281872432845
+Telco,random_forest,Plan & services,2,9,0.8557040998217469,0.06342065152806842
+Telco,random_forest,Plan & services,3,9,0.8557040998217469,0.05531400966183564
+Telco,random_forest,Plan & services,4,9,0.8557040998217469,0.06633211914541837
+Telco,random_forest,Demographics,0,4,0.8557040998217469,-7.620966700250253e-05
+Telco,random_forest,Demographics,1,4,0.8557040998217469,0.0003810483350125127
+Telco,random_forest,Demographics,2,4,0.8557040998217469,-0.0003784649564700926
+Telco,random_forest,Demographics,3,4,0.8557040998217469,-4.262574595059743e-05
+Telco,random_forest,Demographics,4,4,0.8557040998217469,-0.00020021183704044265
+KKBox (pop. A),gradient_boosting,Engagement,0,8,0.9169342657013526,0.015637888077042916
+KKBox (pop. A),gradient_boosting,Engagement,1,8,0.9169342657013526,0.01582296473520306
+KKBox (pop. A),gradient_boosting,Engagement,2,8,0.9169342657013526,0.01655291310849194
+KKBox (pop. A),gradient_boosting,Engagement,3,8,0.9169342657013526,0.015829279321573075
+KKBox (pop. A),gradient_boosting,Engagement,4,8,0.9169342657013526,0.016642363718939346
+KKBox (pop. A),gradient_boosting,Recency,0,1,0.9169342657013526,0.023942295511944267
+KKBox (pop. A),gradient_boosting,Recency,1,1,0.9169342657013526,0.02438607818551075
+KKBox (pop. A),gradient_boosting,Recency,2,1,0.9169342657013526,0.023621537344800658
+KKBox (pop. A),gradient_boosting,Recency,3,1,0.9169342657013526,0.0260382789947452
+KKBox (pop. A),gradient_boosting,Recency,4,1,0.9169342657013526,0.024332530827051002
+KKBox (pop. A),gradient_boosting,Tenure,0,2,0.9169342657013526,0.020261743250743702
+KKBox (pop. A),gradient_boosting,Tenure,1,2,0.9169342657013526,0.020203634584632923
+KKBox (pop. A),gradient_boosting,Tenure,2,2,0.9169342657013526,0.021033661776983736
+KKBox (pop. A),gradient_boosting,Tenure,3,2,0.9169342657013526,0.01968594982157501
+KKBox (pop. A),gradient_boosting,Tenure,4,2,0.9169342657013526,0.019645014937962557
+KKBox (pop. A),gradient_boosting,Price & spend,0,5,0.9169342657013526,0.029454049990629394
+KKBox (pop. A),gradient_boosting,Price & spend,1,5,0.9169342657013526,0.027098186073978625
+KKBox (pop. A),gradient_boosting,Price & spend,2,5,0.9169342657013526,0.027753383548237753
+KKBox (pop. A),gradient_boosting,Price & spend,3,5,0.9169342657013526,0.027767579539896392
+KKBox (pop. A),gradient_boosting,Price & spend,4,5,0.9169342657013526,0.028510658022701918
+KKBox (pop. A),gradient_boosting,Commitment & billing,0,12,0.9169342657013526,0.23841926427849736
+KKBox (pop. A),gradient_boosting,Commitment & billing,1,12,0.9169342657013526,0.23646073784725585
+KKBox (pop. A),gradient_boosting,Commitment & billing,2,12,0.9169342657013526,0.2425419850836501
+KKBox (pop. A),gradient_boosting,Commitment & billing,3,12,0.9169342657013526,0.24378404947282784
+KKBox (pop. A),gradient_boosting,Commitment & billing,4,12,0.9169342657013526,0.24025481629699408
+KKBox (pop. A),gradient_boosting,Demographics,0,2,0.9169342657013526,0.0016014253009395407
+KKBox (pop. A),gradient_boosting,Demographics,1,2,0.9169342657013526,0.0009354743838714263
+KKBox (pop. A),gradient_boosting,Demographics,2,2,0.9169342657013526,0.000980761851478107
+KKBox (pop. A),gradient_boosting,Demographics,3,2,0.9169342657013526,0.0011559310933856315
+KKBox (pop. A),gradient_boosting,Demographics,4,2,0.9169342657013526,0.001135865792491919
+KKBox (pop. A),gradient_boosting,Other,0,3,0.9169342657013526,0.0018191713858947134
+KKBox (pop. A),gradient_boosting,Other,1,3,0.9169342657013526,0.002264014375638723
+KKBox (pop. A),gradient_boosting,Other,2,3,0.9169342657013526,0.0014099978776422883
+KKBox (pop. A),gradient_boosting,Other,3,3,0.9169342657013526,0.0023600495217191986
+KKBox (pop. A),gradient_boosting,Other,4,3,0.9169342657013526,0.0016246743333481195
+KKBox (pop. A),random_forest,Engagement,0,8,0.9124105839681051,0.024222892464497714
+KKBox (pop. A),random_forest,Engagement,1,8,0.9124105839681051,0.02569295266168059
+KKBox (pop. A),random_forest,Engagement,2,8,0.9124105839681051,0.0254074103499472
+KKBox (pop. A),random_forest,Engagement,3,8,0.9124105839681051,0.023335833620105717
+KKBox (pop. A),random_forest,Engagement,4,8,0.9124105839681051,0.0235992122624471
+KKBox (pop. A),random_forest,Recency,0,1,0.9124105839681051,0.0035075008686662468
+KKBox (pop. A),random_forest,Recency,1,1,0.9124105839681051,0.004512889328689207
+KKBox (pop. A),random_forest,Recency,2,1,0.9124105839681051,0.004421298605011836
+KKBox (pop. A),random_forest,Recency,3,1,0.9124105839681051,0.0028541986052127433
+KKBox (pop. A),random_forest,Recency,4,1,0.9124105839681051,0.004985612233045278
+KKBox (pop. A),random_forest,Tenure,0,2,0.9124105839681051,0.010782488793167677
+KKBox (pop. A),random_forest,Tenure,1,2,0.9124105839681051,0.010298622828509352
+KKBox (pop. A),random_forest,Tenure,2,2,0.9124105839681051,0.010944235712438521
+KKBox (pop. A),random_forest,Tenure,3,2,0.9124105839681051,0.010339582758960741
+KKBox (pop. A),random_forest,Tenure,4,2,0.9124105839681051,0.010146889078810672
+KKBox (pop. A),random_forest,Price & spend,0,5,0.9124105839681051,0.020919748753935097
+KKBox (pop. A),random_forest,Price & spend,1,5,0.9124105839681051,0.02169390201479615
+KKBox (pop. A),random_forest,Price & spend,2,5,0.9124105839681051,0.020826502155912197
+KKBox (pop. A),random_forest,Price & spend,3,5,0.9124105839681051,0.02102887504778317
+KKBox (pop. A),random_forest,Price & spend,4,5,0.9124105839681051,0.019863904828558043
+KKBox (pop. A),random_forest,Commitment & billing,0,12,0.9124105839681051,0.25923220217968623
+KKBox (pop. A),random_forest,Commitment & billing,1,12,0.9124105839681051,0.25262986937611576
+KKBox (pop. A),random_forest,Commitment & billing,2,12,0.9124105839681051,0.25622941737752236
+KKBox (pop. A),random_forest,Commitment & billing,3,12,0.9124105839681051,0.2572424924340875
+KKBox (pop. A),random_forest,Commitment & billing,4,12,0.9124105839681051,0.25810730411962457
+KKBox (pop. A),random_forest,Demographics,0,2,0.9124105839681051,0.0018637046653539047
+KKBox (pop. A),random_forest,Demographics,1,2,0.9124105839681051,0.0018471347899695623
+KKBox (pop. A),random_forest,Demographics,2,2,0.9124105839681051,0.0017077407828732794
+KKBox (pop. A),random_forest,Demographics,3,2,0.9124105839681051,0.001410429239866784
+KKBox (pop. A),random_forest,Demographics,4,2,0.9124105839681051,0.001276829401488988
+KKBox (pop. A),random_forest,Other,0,3,0.9124105839681051,0.0025656673707110667
+KKBox (pop. A),random_forest,Other,1,3,0.9124105839681051,0.002783494162146849
+KKBox (pop. A),random_forest,Other,2,3,0.9124105839681051,0.002616743441071878
+KKBox (pop. A),random_forest,Other,3,3,0.9124105839681051,0.0029087478372263886
+KKBox (pop. A),random_forest,Other,4,3,0.9124105839681051,0.002940387560646629

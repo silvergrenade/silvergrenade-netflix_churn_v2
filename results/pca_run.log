@@ -1,0 +1,46 @@
+Netflix (synthetic): PC1+PC2 explain 26.6%; LR on PC1+PC2 AUC 0.936, on PC1-10 0.959
+Telco: PC1+PC2 explain 46.2%; LR on PC1+PC2 AUC 0.833, on PC1-10 0.838
+KKBox (pop. A): PC1+PC2 explain 33.6%; LR on PC1+PC2 AUC 0.763, on PC1-10 0.859
+
+            dataset  n_rows_fit  n_encoded_columns  pc1_var  pc2_var  pc1_2_cum_var  n_components_for_80pct  cv_auc_logreg_pc1_2  cv_auc_logreg_pc1_10
+Netflix (synthetic)        5000                 35    0.140    0.126          0.266                      15                0.936                 0.959
+              Telco        7043                 39    0.323    0.139          0.462                      11                0.833                 0.838
+     KKBox (pop. A)      100000                 95    0.189    0.147          0.336                      11                0.763                 0.859
+
+            dataset component                        feature  loading
+Netflix (synthetic)       PC1         avg_watch_time_per_day    0.707
+Netflix (synthetic)       PC1                    watch_hours    0.508
+Netflix (synthetic)       PC1                last_login_days   -0.489
+Netflix (synthetic)       PC1                    monthly_fee   -0.034
+Netflix (synthetic)       PC1                            age    0.032
+Netflix (synthetic)       PC1        subscription_type_Basic    0.015
+Netflix (synthetic)       PC2                    monthly_fee    0.861
+Netflix (synthetic)       PC2        subscription_type_Basic   -0.363
+Netflix (synthetic)       PC2      subscription_type_Premium    0.341
+Netflix (synthetic)       PC2             number_of_profiles    0.073
+Netflix (synthetic)       PC2                            age   -0.041
+Netflix (synthetic)       PC2                    watch_hours    0.036
+              Telco       PC1                   TotalCharges    0.514
+              Telco       PC1                 MonthlyCharges    0.438
+              Telco       PC1                         tenure    0.399
+              Telco       PC1            StreamingMovies_Yes    0.170
+              Telco       PC1             StreamingMovies_No   -0.170
+              Telco       PC1                 StreamingTV_No   -0.169
+              Telco       PC2                         tenure    0.480
+              Telco       PC2                 MonthlyCharges   -0.451
+              Telco       PC2        Contract_Month-to-month   -0.282
+              Telco       PC2    InternetService_Fiber optic   -0.265
+              Telco       PC2              Contract_Two year    0.208
+              Telco       PC2 PaymentMethod_Electronic check   -0.206
+     KKBox (pop. A)       PC1               log_active_share    0.305
+     KKBox (pop. A)       PC1                log_unq_per_day    0.267
+     KKBox (pop. A)       PC1               log_secs_per_day    0.259
+     KKBox (pop. A)       PC1       log_recent7_secs_per_day    0.257
+     KKBox (pop. A)       PC1                log_days_active    0.254
+     KKBox (pop. A)       PC1             tx_last_list_price    0.250
+     KKBox (pop. A)       PC2                       tx_count    0.320
+     KKBox (pop. A)       PC2              tx_last_plan_days   -0.300
+     KKBox (pop. A)       PC2                   tx_count_90d    0.293
+     KKBox (pop. A)       PC2              tx_mean_plan_days   -0.289
+     KKBox (pop. A)       PC2             tx_last_list_price   -0.282
+     KKBox (pop. A)       PC2                   tx_last_paid   -0.282

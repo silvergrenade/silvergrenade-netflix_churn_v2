@@ -1,0 +1,17 @@
+dataset,metric,best,vs,best_mean,other_mean,diff,p_value,significant_0.05
+netflix,roc_auc,gradient_boosting,logreg,0.9997,0.9652,0.0344,0.0041,True
+netflix,roc_auc,gradient_boosting,random_forest,0.9997,0.9962,0.0035,0.0066,True
+netflix,pr_auc,gradient_boosting,logreg,0.9997,0.9665,0.0332,0.0038,True
+netflix,pr_auc,gradient_boosting,random_forest,0.9997,0.9966,0.0031,0.0069,True
+telco,roc_auc,logreg,random_forest,0.8427,0.8416,0.001,0.7037,False
+telco,roc_auc,logreg,gradient_boosting,0.8427,0.8235,0.0191,0.0029,True
+telco,pr_auc,random_forest,logreg,0.6499,0.643,0.0069,0.3902,False
+telco,pr_auc,random_forest,gradient_boosting,0.6499,0.6215,0.0284,0.0106,True
+kkbox_A_all,roc_auc,gradient_boosting,logreg,0.918,0.882,0.036,0.0,True
+kkbox_A_all,roc_auc,gradient_boosting,random_forest,0.918,0.9132,0.0048,0.0,True
+kkbox_A_all,pr_auc,gradient_boosting,logreg,0.6636,0.5915,0.0722,0.0,True
+kkbox_A_all,pr_auc,gradient_boosting,random_forest,0.6636,0.6307,0.0329,0.0,True
+kkbox_B_all,roc_auc,gradient_boosting,logreg,0.925,0.8714,0.0536,0.0,True
+kkbox_B_all,roc_auc,gradient_boosting,random_forest,0.925,0.9178,0.0072,0.0,True
+kkbox_B_all,pr_auc,gradient_boosting,logreg,0.7235,0.5641,0.1594,0.0,True
+kkbox_B_all,pr_auc,gradient_boosting,random_forest,0.7235,0.6747,0.0488,0.0,True
